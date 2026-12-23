@@ -1,1 +1,742 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tasha Starkova Art | Original Oil Paintings & Portraits</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F3EEE3;
+    color: #302A23;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.container {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+/* HEADER */
+
+header {
+    padding: 25px 0 15px;
+}
+
+.logo {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #C4B49B;
+}
+
+.social-top {
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 55px;
+    padding: 22px 0;
+}
+
+nav a {
+    font-size: 14px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: #A36D4E;
+}
+
+/* HERO */
+
+.hero-image {
+    height: 520px;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.hero-image img {
+    height: 100%;
+    object-position: center 40%;
+}
+
+.hero-content {
+    text-align: center;
+    padding: 40px 10px 55px;
+}
+
+.hero-content h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 5vw, 57px);
+    font-weight: normal;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #716B5E;
+    margin-bottom: 28px;
+}
+
+.main-button {
+    display: inline-block;
+    background: #302A23;
+    color: white;
+    padding: 17px 35px;
+    border-radius: 4px;
+    letter-spacing: 1px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background: #8C765A;
+}
+
+/* SECTION HEADINGS */
+
+section {
+    padding: 65px 0;
+}
+
+.section-heading {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.section-intro {
+    color: #716B5E;
+    margin-bottom: 30px;
+}
+
+/* GALLERY */
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.artwork {
+    background: #FFFFFF;
+    padding-bottom: 20px;
+    overflow: hidden;
+}
+
+.artwork img {
+    height: 390px;
+    transition: transform 0.4s;
+}
+
+.artwork:hover img {
+    transform: scale(1.03);
+}
+
+.artwork-info {
+    padding: 18px;
+}
+
+.artwork-info h3 {
+    font-family: Georgia, serif;
+    font-size: 21px;
+    font-weight: normal;
+}
+
+.artwork-info p {
+    color: #716B5E;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.price {
+    display: block;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.artwork-button {
+    display: inline-block;
+    border: 1px solid #302A23;
+    padding: 10px 16px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-top: 15px;
+}
+
+.artwork-button:hover {
+    background: #302A23;
+    color: white;
+}
+
+/* COMMISSIONS */
+
+.commissions {
+    background: #E7DFD0;
+}
+
+.commission-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.commission-layout img {
+    height: 500px;
+}
+
+.commission-text h2 {
+    font-family: Georgia, serif;
+    font-size: 40px;
+    font-weight: normal;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.commission-text p {
+    color: #625B50;
+    margin-bottom: 20px;
+}
+
+.commission-text ul {
+    padding-left: 20px;
+    margin-bottom: 25px;
+    color: #625B50;
+}
+
+/* ABOUT */
+
+.about-layout {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.about-layout img {
+    height: 480px;
+}
+
+.about-text p {
+    color: #716B5E;
+    margin: 15px 0;
+}
+
+/* CONTACT */
+
+.contact-section {
+    background: #302A23;
+    color: #F3EEE3;
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.contact-section p {
+    color: #D5CBB9;
+    margin-bottom: 25px;
+}
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.contact-buttons a {
+    padding: 14px 25px;
+    border: 1px solid #C4B49B;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+.contact-buttons a:hover {
+    background: #C4B49B;
+    color: #302A23;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 25px 0;
+    text-align: center;
+    font-size: 13px;
+    color: #716B5E;
+}
+
+footer a {
+    text-decoration: underline;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .logo {
+        font-size: 21px;
+        letter-spacing: 2px;
+    }
+
+    .header-top {
+        flex-direction: column;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+
+    .hero-image {
+        height: 330px;
+    }
+
+    .hero-content {
+        padding: 30px 0 40px;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .artwork img {
+        height: 250px;
+    }
+
+    .artwork-info {
+        padding: 12px;
+    }
+
+    .artwork-info h3 {
+        font-size: 17px;
+    }
+
+    .commission-layout,
+    .about-layout {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .commission-layout img,
+    .about-layout img {
+        height: 350px;
+    }
+
+    .section-heading {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 430px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .artwork img {
+        height: 380px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+<div class="container">
+
+    <div class="header-top">
+        <div class="logo">Tasha Starkova Art</div>
+
+        <div class="social-top">
+            ORIGINAL OIL PAINTINGS
+        </div>
+    </div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#commissions">Commissions</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</div>
+</header>
+
+<!-- HOMEPAGE HERO -->
+
+<main id="home">
+
+<div class="container">
+
+    <div class="hero-image">
+        <img src="images/hero-painting.jpg"
+             alt="Featured original oil painting by Tasha Starkova">
+    </div>
+
+    <div class="hero-content">
+
+        <h1>Art That Captures the Beauty of Life.</h1>
+
+        <p>
+            Original oil paintings and bespoke portraits
+            by Tasha Starkova.
+        </p>
+
+        <a href="#gallery" class="main-button">
+            EXPLORE THE COLLECTION →
+        </a>
+
+    </div>
+
+</div>
+
+</main>
+
+<!-- SELECTED WORKS -->
+
+<section id="gallery">
+<div class="container">
+
+    <h2 class="section-heading">Selected Works</h2>
+
+    <p class="section-intro">
+        Discover original paintings and portraits.
+    </p>
+
+    <div class="gallery-grid">
+
+        <!-- ARTWORK 1 -->
+
+        <div class="artwork">
+            <img src="images/painting-01.jpg"
+                 alt="Original oil painting 1">
+
+            <div class="artwork-info">
+                <h3>Figurative Study</h3>
+                <p>Oil on canvas | [Add dimensions]</p>
+                <span class="price">Price: [Add price]</span>
+
+                <a href="#" class="artwork-button whatsapp-link">
+                    ENQUIRE ON WHATSAPP
+                </a>
+            </div>
+        </div>
+
+        <!-- ARTWORK 2 -->
+
+        <div class="artwork">
+            <img src="images/painting-02.jpg"
+                 alt="Original oil painting 2">
+
+            <div class="artwork-info">
+                <h3>Portrait in Colour</h3>
+                <p>Oil on canvas | [Add dimensions]</p>
+                <span class="price">Price: [Add price]</span>
+
+                <a href="#" class="artwork-button whatsapp-link">
+                    ENQUIRE ON WHATSAPP
+                </a>
+            </div>
+        </div>
+
+        <!-- ARTWORK 3 -->
+
+        <div class="artwork">
+            <img src="images/painting-03.jpg"
+                 alt="Original oil painting 3">
+
+            <div class="artwork-info">
+                <h3>Winter Memories</h3>
+                <p>Oil on canvas | [Add dimensions]</p>
+                <span class="price">Price: [Add price]</span>
+
+                <a href="#" class="artwork-button whatsapp-link">
+                    ENQUIRE ON WHATSAPP
+                </a>
+            </div>
+        </div>
+
+        <!-- ARTWORK 4 -->
+
+        <div class="artwork">
+            <img src="images/painting-04.jpg"
+                 alt="Original oil painting 4">
+
+            <div class="artwork-info">
+                <h3>New Dress</h3>
+                <p>Oil on canvas | [Add dimensions]</p>
+                <span class="price">Price: [Add price]</span>
+
+                <a href="#" class="artwork-button whatsapp-link">
+                    ENQUIRE ON WHATSAPP
+                </a>
+            </div>
+        </div>
+
+        <!-- ARTWORK 5 -->
+
+        <div class="artwork">
+            <img src="images/painting-05.jpg"
+                 alt="Original oil painting 5">
+
+            <div class="artwork-info">
+                <h3>Expressions</h3>
+                <p>Oil on canvas | [Add dimensions]</p>
+                <span class="price">Price: [Add price]</span>
+
+                <a href="#" class="artwork-button whatsapp-link">
+                    ENQUIRE ON WHATSAPP
+                </a>
+            </div>
+        </div>
+
+        <!-- ARTWORK 6 -->
+
+        <div class="artwork">
+            <img src="images/painting-06.jpg"
+                 alt="Original oil painting 6">
+
+            <div class="artwork-info">
+                <h3>Original Composition</h3>
+                <p>Oil on canvas | [Add dimensions]</p>
+                <span class="price">Price: [Add price]</span>
+
+                <a href="#" class="artwork-button whatsapp-link">
+                    ENQUIRE ON WHATSAPP
+                </a>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- CUSTOM PORTRAITS -->
+
+<section class="commissions" id="commissions">
+
+<div class="container">
+
+    <div class="commission-layout">
+
+        <img src="images/custom-portrait.jpg"
+             alt="Custom oil portrait painting">
+
+        <div class="commission-text">
+
+            <h2>Commission a Personal Portrait</h2>
+
+            <p>
+                Turn your favourite photograph into
+                a timeless original oil painting.
+                Each portrait is individually created
+                with care and attention to detail.
+            </p>
+
+            <ul>
+                <li>Personalised portrait artwork</li>
+                <li>Choice of painting size</li>
+                <li>Individual quotation</li>
+                <li>Made to order</li>
+            </ul>
+
+            <a href="#" class="main-button whatsapp-link">
+                REQUEST A PORTRAIT →
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- ABOUT THE ARTIST -->
+
+<section id="about">
+
+<div class="container">
+
+    <div class="about-layout">
+
+        <img src="images/artist-photo.jpg"
+             alt="Artist Tasha Starkova">
+
+        <div class="about-text">
+
+            <h2 class="section-heading">
+                About the Artist
+            </h2>
+
+            <p>
+                Welcome to the artistic world of
+                Tasha Starkova.
+            </p>
+
+            <p>
+                Tasha is a portrait artist working
+                primarily with oil painting. Her work
+                explores people, expression, atmosphere
+                and the beauty of everyday life.
+            </p>
+
+            <p>
+                Through original artworks and
+                commissioned portraits, she creates
+                paintings that can be treasured for years.
+            </p>
+
+            <a href="#contact" class="main-button">
+                GET IN TOUCH →
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact-section" id="contact">
+
+<div class="container">
+
+    <h2>Let's Create Something Beautiful.</h2>
+
+    <p>
+        Interested in an original painting or
+        a personalised portrait?
+        Get in touch with Tasha.
+    </p>
+
+    <div class="contact-buttons">
+
+        <a href="#" class="whatsapp-link">
+            MESSAGE ON WHATSAPP
+        </a>
+
+        <a href="https://www.instagram.com/starkova_portraits/"
+           target="_blank" rel="noopener noreferrer">
+            FOLLOW ON INSTAGRAM
+        </a>
+
+    </div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container">
+
+    <p>Tasha Starkova Art | Original Oil Paintings</p>
+
+    <p>
+        © 2026 Tasha Starkova Art.
+        All Rights Reserved.
+    </p>
+
+    <p>
+        <a href="https://www.instagram.com/starkova_portraits/"
+           target="_blank" rel="noopener noreferrer">
+            Instagram
+        </a>
+    </p>
+
+</div>
+
+</footer>
+
+<!-- WHATSAPP SETTINGS -->
+
+<script>
+
+// Replace with Tasha's actual WhatsApp number.
+// Include the country code, without + or spaces.
+
+const whatsappNumber = "YOURNUMBERWITHCOUNTRYCODE";
+
+const defaultMessage =
+    "Hello Tasha, I am interested in your artwork. I would like to know more.";
+
+document.querySelectorAll(".whatsapp-link").forEach(link => {
+
+    link.href =
+        "https://wa.me/" + whatsappNumber +
+        "?text=" + encodeURIComponent(defaultMessage);
+
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+
+});
+
+</script>
+
+</body>
+</html>
+

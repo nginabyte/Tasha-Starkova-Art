@@ -1,0 +1,34 @@
+media:
+  - name: images
+    label: Artwork and artist photos
+    input: images
+    output: /images
+    categories: [image]
+
+content:
+  - name: artworks
+    label: Gallery paintings
+    type: file
+    path: data/artworks.json
+    list: true
+    fields:
+      - name: title
+        label: Painting title
+        type: string
+      - name: image
+        label: Painting photo
+        type: image
+        options:
+          media: images
+      - name: description
+        label: Description
+        type: text
+      - name: dimensions
+        label: Dimensions
+        type: string
+      - name: price
+        label: Price
+        type: string
+      - name: available
+        label: Available for purchase
+        type: boolean

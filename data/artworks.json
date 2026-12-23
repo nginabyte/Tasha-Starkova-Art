@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Portrait One",
+    "image": "/images/painting-01.jpg",
+    "description": "A beautiful original portrait.",
+    "dimensions": "To be confirmed",
+    "price": "To be confirmed",
+    "available": true
+  },
+  {
+    "title": "Portrait Two",
+    "image": "/images/painting-02.jpg",
+    "description": "An expressive original artwork.",
+    "dimensions": "To be confirmed",
+    "price": "To be confirmed",
+    "available": true
+  }
+]
